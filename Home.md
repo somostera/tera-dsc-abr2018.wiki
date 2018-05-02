@@ -1,0 +1,1 @@
+Bem-vindxs a wiki da turma de abril de 2018 de Data Science & Machine Learning for Business da Tera!
